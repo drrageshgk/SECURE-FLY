@@ -1,0 +1,4 @@
+[trust_bridge] initialised 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 -> score 100
+[trust_bridge] reportBehavior() tx: b7b8ddfe5e91c58f1d89df1a6fe6a4e3d35a6322bf3c04b1dda8a545cfefdee8
+[trust_bridge] telemetry sent: {'battery_level': 95, 'signal_strength': 90, 'packet_loss_rate': 3, 'gps_deviation': 88, 'response_time': 60, 'spoofing_detected': True, 'dos_detected': False}
+[trust_bridge] trust score: 100 -> 60  (isTrusted=True)

@@ -1,0 +1,52 @@
+{
+  "overall_metrics": [
+    {
+      "model": "IsolationForest",
+      "precision": 0.6613,
+      "recall": 0.5218,
+      "f1": 0.5833,
+      "roc_auc": 0.8417,
+      "confusion_matrix": [
+        [
+          2376,
+          294
+        ],
+        [
+          526,
+          574
+        ]
+      ]
+    },
+    {
+      "model": "Autoencoder(MLP)",
+      "precision": 0.8994,
+      "recall": 1.0,
+      "f1": 0.9471,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          2547,
+          123
+        ],
+        [
+          0,
+          1100
+        ]
+      ]
+    }
+  ],
+  "per_attack_recall": {
+    "IsolationForest": {
+      "DOS": 0.7,
+      "JAMMING": 0.56,
+      "SPOOFING": 0.1867
+    },
+    "Autoencoder(MLP)": {
+      "DOS": 1.0,
+      "JAMMING": 1.0,
+      "SPOOFING": 1.0
+    }
+  },
+  "eval_set_size": 3770,
+  "eval_set_attack_rows": 1100
+}
